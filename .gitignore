@@ -1,0 +1,6 @@
+data/
+ckpt*/
+*.onnx
+*.pt
+*.zip
+__pycache__/
